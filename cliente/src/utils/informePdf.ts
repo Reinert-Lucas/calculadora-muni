@@ -13,7 +13,7 @@ const TEXTO: RGB = [33, 37, 41];
 const GRIS: RGB = [108, 117, 125];
 
 const LEYENDA =
-  "El presente informe es referencial, no cosntituye una liquidación oficial. No incluye costos menores referidos a los Tributos 231 " +
+  "El presente informe es referencial, no constituye una liquidación oficial. No incluye costos menores referidos a los Tributos 231 " +
   "(Inspecciones y demoliciones) y Tributo 233 (Derechos de Oficina). Los valores están sujetos " +
   "al valor de la UT (Unidad Tributaria) vigente sujeto a actualización.";
 
