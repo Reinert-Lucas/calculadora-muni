@@ -270,7 +270,9 @@ function ResultadosDetalle({
                     {resultados.DetalleVisados.length > 0 && (
                       <>
                         <h6 className="fw-bold mb-2">
-                          Visados - Colegio de Arquitectos de la Provincia de Misiones y Consejo Profesional de Ingeniería de Misiones
+                          Visados - Colegio de Arquitectos de la Provincia de
+                          Misiones y Consejo Profesional de Ingeniería de
+                          Misiones
                         </h6>
                         <div className="table-responsive tabla-fdu-responsive mb-3">
                           <table className="table tabla-fdu-resultados">
@@ -325,7 +327,7 @@ function ResultadosDetalle({
                 visado de las Instalaciones Complementarias conforme a la
                 Ordenanza XVIII - N°320. No se contemplan gastos menores
                 correspondientes al registro de la tarea profesional que puede
-                gestionarse en las plataformas de Autogesti?n del Colegio de
+                gestionarse en las plataformas de Autogestión del Colegio de
                 Arquitectos o consultar por medios habilitados al CPIM
               </h6>
             )}
